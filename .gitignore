@@ -1,0 +1,17 @@
+# Java / Maven build files
+target/
+*.class
+*.jar
+*.war
+
+# Node / React files
+node_modules/
+build/
+dist/
+.env.local
+
+# IDE configurations
+.idea/
+*.iml
+.vscode/
+.DS_Store

@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+  --color-obsidian: #0D0E12;
+  --color-gold: #FFB800;
+  --color-plasma: #9D00FF;
+  --color-glass: rgba(17, 18, 25, 0.75);
+  --color-glass-border: rgba(255, 255, 255, 0.08);
+}
+
+:root {
+  --background: #0D0E12;
+  --foreground: #EDEDED;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  overflow-x: hidden;
+}
+
+/* Custom scrollbar matching the dark theme */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0D0E12;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
